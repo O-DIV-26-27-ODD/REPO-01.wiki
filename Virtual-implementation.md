@@ -8,3 +8,7 @@
 <img width="1398" height="470" alt="Screenshot 2026-12-02 110857" src="https://github.com/user-attachments/assets/945ccbac-5797-457a-a20e-356397fffcf5" />
 <img width="596" height="470" alt="Screenshot 2026-12-02 110845" src="https://github.com/user-attachments/assets/fc4e290d-7868-4028-afd2-a0c4ca0d8162" />
 <img width="331" height="388" alt="Screenshot 2026-12-02 110822" src="https://github.com/user-attachments/assets/995c5e2d-22ec-4b38-986e-34a1c34d4710" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-02 at 10 25 26 AM" src="https://github.com/user-attachments/assets/581722b6-3e03-4aa3-b464-7f318135670f" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-02 at 10 25 17 AM" src="https://github.com/user-attachments/assets/4259eb4d-dea2-4278-a4c5-35920977b992" />
+<img width="1204" height="1600" alt="WhatsApp Image 2026-12-02 at 10 25 10 AM" src="https://github.com/user-attachments/assets/b87a22e4-0550-4aff-87e7-6c542352eec2" />
+<img width="1041" height="1280" alt="WhatsApp Image 2026-12-02 at 10 24 52 AM" src="https://github.com/user-attachments/assets/24d07ddf-7a3a-4ec3-8f61-7d4180b7d33d" />
